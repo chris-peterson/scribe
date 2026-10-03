@@ -28,4 +28,6 @@ jobs:
           # HEAD, and there is no branch there to push a projection to.
           ref: ${{ github.head_ref }}
 
-      - uses: chris-peterson/shipyard/actions/project@v2
+      # Pinned: logbook is in maintenance mode and doesn't take shipyard's
+      # newer gates (v2.4.0 added the validator).
+      - uses: chris-peterson/shipyard/actions/project@v2.2.0

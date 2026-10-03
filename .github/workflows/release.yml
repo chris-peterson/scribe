@@ -12,5 +12,6 @@ on:
 
 jobs:
   notify:
-    uses: chris-peterson/shipyard/.github/workflows/notify-marketplace.yml@v2
+    # Pinned with project.yml: logbook is in maintenance mode.
+    uses: chris-peterson/shipyard/.github/workflows/notify-marketplace.yml@v2.2.0
     secrets: inherit
