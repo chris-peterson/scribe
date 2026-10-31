@@ -13,7 +13,5 @@
     "session",
     "claude-code"
   ],
-  "homepage": "https://chris-peterson.github.io/logbook/#/",
-  "icon": ".claude-plugin/icon.svg",
-  "documentationUrl": "https://chris-peterson.github.io/logbook/#/"
+  "homepage": "https://chris-peterson.github.io/logbook/#/"
 }

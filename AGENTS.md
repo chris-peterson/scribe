@@ -47,7 +47,7 @@ hooks/                   CLI freshness and orphan-note reminders
 templates/retro.md       the retro shape — frontmatter plus section scaffolding
 tests/                   unittest suites
 SPEC.md / STATUS.md      requirements and their coverage
-docs/                    docsify site (README.md, _sidebar.md, cli.md, skills.md are source)
+docs/                    docsify site (README.md, _sidebar.md, cli.md, skills.md, favicon are source)
 ```
 
 `.claude-plugin/plugin.json`, `hooks/hooks.json`, `plugin.yml`'s `suite.describe`
