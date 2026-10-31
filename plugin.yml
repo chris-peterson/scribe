@@ -7,6 +7,7 @@ version: 0.16.0
 description: A log of important learnings, e.g. AI-assisted coding session retros.
 author: Chris Peterson
 repository: https://github.com/chris-peterson/logbook
+icon: .claude-plugin/icon.svg
 keywords: [retrospective, ai, session, claude-code]
 license: MIT
 

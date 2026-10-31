@@ -227,7 +227,7 @@ Triggered by a release-prep pass on the `note` skill ahead of v0.5.0.
   - All sampled prior requirements remain covered. The release pass touched only NOTE and prose, no implementation surface.
 
 - **Decoupling pass**
-  - Stripped lingering `ai-sdlc` / personal-repo references from `skills/note/SKILL.md`, `docs/README.md`, `hooks/cli-freshness.sh`, and `CHANGELOG.md` so the plugin reads as a standalone artifact rather than a slice of a private workflow.
+  - Stripped lingering personal-repo references from `skills/note/SKILL.md`, `docs/README.md`, `hooks/cli-freshness.sh`, and `CHANGELOG.md` so the plugin reads as a standalone artifact rather than a slice of a private workflow.
 
 ### 2026-05-17 — `note` skill spec'd, INSTALL-4 relaxed
 

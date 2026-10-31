@@ -556,9 +556,8 @@ def _sum_subagent_tokens(transcript_path):
     LLM calls the *parent* made — every sub-agent's own LLM calls live in its
     own jsonl. Without aggregating these, `tokens` (and any downstream cost
     estimate) silently undercounts multi-agent sessions by their orchestrated
-    sub-agents — often the bulk of the bill (see ai-sdlc's
-    bridge-ai-ralph-burndown retro, where parent-only reporting understated the
-    campaign cost by ~65%).
+    sub-agents — often the bulk of the bill (one retro found parent-only
+    reporting understated a campaign's cost by ~65%).
 
     Returns (totals_dict, subagent_count). Empty / missing dir → zeros.
     """
